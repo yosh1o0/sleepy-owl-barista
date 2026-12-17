@@ -232,6 +232,10 @@ def draw():
     zed(636, 196, 8, TEAL)
     zed(700, 140, 11, TEAL)
     zed(776, 72, 14, TEAL)
+    # one tiny steam heart drifting up from the mug
+    c.circle(742, 512, 13, PINK)
+    c.circle(766, 512, 13, PINK)
+    c.poly([(732, 518), (776, 518), (754, 548)], PINK)
     # scattered coffee beans on counter
     for x, y, tilt in ((180, 852, 0.4), (252, 896, -0.3), (640, 868, 0.2),
                        (120, 920, 0.9), (930, 884, -0.5)):
